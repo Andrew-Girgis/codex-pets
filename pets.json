@@ -1,0 +1,34 @@
+[
+  {
+    "id": "doodlebob",
+    "displayName": "Doodle Bob",
+    "description": "Mee hoy minoy! A pencil-wielding, scribbly DoodleBob-style digital pet with funny facial expressions for every state. You doodle! Me SpongeBob!",
+    "spritesheetPath": "doodlebob/spritesheet.webp",
+    "petJsonPath": "doodlebob/pet.json",
+    "previewPath": "previews/doodlebob.gif"
+  },
+  {
+    "id": "figaro",
+    "displayName": "Figaro",
+    "description": "Figaro is a compact domestic black shorthair cat with green-yellow eyes, pointed ears, white whiskers, and glossy black fur.",
+    "spritesheetPath": "figaro/spritesheet.webp",
+    "petJsonPath": "figaro/pet.json",
+    "previewPath": "previews/figaro.gif"
+  },
+  {
+    "id": "milo",
+    "displayName": "Milo",
+    "description": "Milo is a Coton de Tulear dog with fluffy white fur, warm tan ears, dark expressive eyes, a black nose, and a playful tongue-out smile.",
+    "spritesheetPath": "milo/spritesheet.webp",
+    "petJsonPath": "milo/pet.json",
+    "previewPath": "previews/milo.gif"
+  },
+  {
+    "id": "sukuna",
+    "displayName": "Sukuna",
+    "description": "A compact chibi digital pet of early-series Sukuna possessing Yuji's body, with pink hair, black tattoos, and an idle pose on a throne of skulls.",
+    "spritesheetPath": "sukuna/spritesheet.webp",
+    "petJsonPath": "sukuna/pet.json",
+    "previewPath": "previews/sukuna.gif"
+  }
+]
